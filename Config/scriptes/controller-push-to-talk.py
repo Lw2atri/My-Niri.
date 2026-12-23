@@ -7,14 +7,10 @@ import sys
 import os
 from evdev import ecodes
 
-# نفس جهاز الكيبورد/الماوس الذي فيه الزر
 DEVICE_PATH = "/dev/input/event4"
 
-# الزر الذي تريد استخدامه لتشغيل/إيقاف Push-to-Talk
-# BTN_SIDE = الزر الجانبي الأول في كثير من الماوسات
 BUTTON = ecodes.KEY_RIGHTALT
 
-# غيّر هذا إلى مكان push_to_talk.py عندك
 SCRIPT = "/home/lw2atri/.config/scriptes/push-to-talk.py"
 
 process = None
@@ -81,6 +77,5 @@ for event in device.read_loop():
 
     if event.type == ecodes.EV_KEY and event.code == BUTTON:
 
-        # key down
         if event.value == 1:
             toggle()
