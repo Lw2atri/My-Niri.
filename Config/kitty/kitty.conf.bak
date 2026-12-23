@@ -1,0 +1,13 @@
+enable_audio_bell no
+
+background_opacity 0.8
+background_blur 0
+foreground #D8DEE9
+background #23272D
+
+confirm_os_window_close 0
+
+cursor_shape beam
+
+font_family URW Bookman
+font_weight light

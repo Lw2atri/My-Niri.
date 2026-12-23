@@ -1,0 +1,8 @@
+include "./fg/animation.kdl"
+include "./fg/autostart.kdl"
+include "./fg/keybinds.kdl"
+include "./fg/input.kdl"
+include "./fg/display.kdl"
+include "./fg/layout.kdl"
+include "./fg/rules.kdl"
+include "./fg/misc.kdl"
