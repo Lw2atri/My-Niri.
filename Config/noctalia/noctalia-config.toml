@@ -1,0 +1,119 @@
+[bar.default]
+auto_hide = true
+background_opacity = 0.7999999821186066
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "network",
+    "bluetooth",
+    "volume",
+    "input_volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session"
+]
+font_family = "MonaspiceRn NFM"
+position = "bottom"
+reserve_space = false
+show_on_workspace_switch = false
+start = [ "keyboard_layout", "clipboard", "launcher", "wallpaper", "workspaces" ]
+thickness = 20
+
+    [bar.default.dead_zone.actions]
+    middle = "clipboard-clear"
+
+[calendar]
+
+[control_center.calendar]
+show_events_card = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 683.0
+    cy = 586.0
+    output = "HDMI-A-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[osd.kinds]
+volume_input = false
+
+[shell]
+clipboard_confirm_clear_history = false
+lang = "en"
+polkit_agent = true
+
+[theme]
+community_palette = "Mine"
+mode = "dark"
+source = "community"
+wallpaper_scheme = "m3-content"
+
+[wallpaper]
+directory = "/home/lw2atri/Wallpapers"
+directory_dark = "/home/lw2atri/Wallpapers"
+directory_light = "/home/lw2atri/Wallpapers"
+enabled = false
+
+    [wallpaper.default]
+    path = "/home/lw2atri/Wallpapers/6.jpeg"
+
+    [wallpaper.last]
+    path = "/home/lw2atri/Wallpapers/6.jpeg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/lw2atri/Wallpapers/6.jpeg"
+
+[widget.clock]
+format = "{:%H:%M} | {:%D}"
+
+[widget.control-center]
+enabled = false
+
+[widget.launcher]
+enabled = false
+
+[widget.media]
+album_art_only = true
+enabled = false
+hide_when_no_media = true
+
+[widget.network]
+enabled = false
+
+[widget.wallpaper]
+enabled = false
+
+[widget.workspaces]
+style = "minimal"
