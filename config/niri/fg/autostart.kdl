@@ -1,4 +1,0 @@
-spawn-at-startup "noctalia"
-spawn-sh-at-startup "mpvpaper -p -a FULL -o 'no-audio --loop-file=inf --profile=fast' HDMI-A-1 '/home/lw2atri/Animated Wallpapers/Jake.mp4'"
-spawn-sh-at-startup "python3 '/home/lw2atri/.config/scriptes/controller-push-to-talk.py'"
-// spawn-sh-at-startup "sleep 1; discord"
